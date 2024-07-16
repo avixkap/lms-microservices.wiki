@@ -1,4 +1,4 @@
-## How To Setup Vault
+## How To
 
 1. Start Docker Desktop
 2. In your project root directory, Execute the following command `docker compose up -d`
