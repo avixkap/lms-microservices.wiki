@@ -12,10 +12,34 @@
 
 ![image](https://github.com/user-attachments/assets/0e3f5db2-9304-418c-997b-97359c931f87)
 
-4. Right click vault_token.env file And click edit
+4. Right click the vault_token.env file And click edit
 5. Copy secret key
-6. Go to vault UI
-![image](https://github.com/user-attachments/assets/a2aa14e5-8166-48b1-a2a3-bc938c9570c8)
+6. Go to [vault UI](http://localhost:8200/ui/vault/secrets/secret/show/spring-boot-lms) and login with the secret key
+
+![image](https://github.com/user-attachments/assets/831721aa-520a-469f-8870-04c60120b71f)
+
+![image](https://github.com/user-attachments/assets/204c20e3-0ee3-47d5-a29f-e9c54c273f73)
+
+7. Now paste the credentials I provided
+
+```json
+{
+  "vault.cognito_client_id": "",
+  "vault.cognito_client_secret": "",
+  "vault.cognito_issuer_uri": "",
+  "vault.cognito_logout_uri": "",
+  "vault.db_password": "",
+  "vault.db_url": "",
+  "vault.db_username": "",
+}
+```
+
+8. IDE setup
+
+`VAULT_TOKEN=<Your Secret Key>`
+
+[recording_20240716-142608.webm](https://github.com/user-attachments/assets/0e83da53-5df7-466f-ba31-ad8c3ba879d6)
+
 
 
 
