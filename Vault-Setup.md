@@ -2,6 +2,16 @@
 
 1. Start Docker Desktop
 2. In your project root directory, Execute the following command `docker compose up -d`
+
+If you get an error (No such file or directorycute 'sh'). if not ignore these steps
+
+* Open the vault-init.sh Script in VSCode
+* At the bottom right corner of the VSCode window, you will see the current line ending format, which might say CRLF
+* Click on CRLF
+* Select LF
+* Save the File
+
+
 3. Now go to Docker Desktop and follow the path to get vault secret
 
 ![image](https://github.com/user-attachments/assets/f8ff8da7-05cd-4ff1-8312-35bf61846696)
