@@ -27,7 +27,7 @@ If you get an error (No such file or directorycute 'sh'). if not ignore these st
 6. Go to [vault UI](http://localhost:8200/ui/vault/secrets) and login with the secret key
 
 
-7. Enable New engine > Select KV and next > Enable Engine
+7. Enable New engine > Select KV and next > Set path to 'secret' > Enable Engine
 Create Secret > Enable Json Mode > Set Path for this secret to 'spring-boot-lms' > Paste secret to version data > Save
 
 version data (I will give secret values)
