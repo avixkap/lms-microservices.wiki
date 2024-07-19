@@ -24,11 +24,7 @@ If you get an error (No such file or directorycute 'sh'). if not ignore these st
 
 4. Right click the vault_token.env file And click edit
 5. Copy secret key
-6. Go to [vault UI](http://localhost:8200/ui/vault/secrets/secret/show/spring-boot-lms) and login with the secret key
-
-![image](https://github.com/user-attachments/assets/831721aa-520a-469f-8870-04c60120b71f)
-
-![image](https://github.com/user-attachments/assets/204c20e3-0ee3-47d5-a29f-e9c54c273f73)
+6. Go to [vault UI](http://localhost:8200/ui/vault/secrets) and login with the secret key
 
 
 7. Enable New engine > Select KV and next > Enable Engine
