@@ -24,7 +24,7 @@
 7. Enable New engine > Select KV and next > Enable Engine
 Create Secret > Enable Json Mode > Set Path for this secret to 'spring-boot-lms' > Paste secret to version data > Save
 
-version data
+version data (I will give secret values)
 ```json
 {
   "vault.cognito_client_id": "",
